@@ -1,55 +1,121 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Nishant Pawar
+# 👋 Hi, I'm Nishant Shankar Pawar
 
-### Developer | Tech Enthusiast | Problem Solver
+### Full Stack Developer | Web Developer | Tech Enthusiast
 
-📧 nishantpawar393@gmail.com  
-📱 9881821001
+Building modern web applications and exploring new technologies.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nishant-pawar-44b4162bb)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Nishant393)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel)](https://portfolio-client-five-nu.vercel.app/)
+<br/>
+
+<a href="https://www.linkedin.com/in/nishant-pawar-44b4162bb">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Nishant393">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://portfolio-client-five-nu.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 👨‍💻 Passionate about technology and software development.
-- 🌱 Continuously learning and exploring new technologies.
-- 💡 Interested in building practical and innovative projects.
-- 🎯 Focused on improving programming and problem-solving skills.
+- 💻 Interested in Web Development and Software Development.
+- 🚀 Building practical projects and web applications.
+- 🌱 Continuously learning and improving my development skills.
+- 💡 Interested in creating responsive and user-friendly applications.
+- 🤝 Open to collaboration and learning opportunities.
 
 ---
 
-## 🌐 Connect With Me
+## 🛠️ Tech Stack
+
+### Languages & Technologies
 
 <p align="left">
-<a href="https://www.linkedin.com/in/nishant-pawar-44b4162bb" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://github.com/Nishant393" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-<a href="https://portfolio-client-five-nu.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-Website-58A6FF?style=for-the-badge&logo=vercel" />
-</a>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css" />
+</p>
+
+### Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+</p>
+
+### Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🛒 Shop App
+
+A shopping application project.
+
+[View Repository](https://github.com/Nishant393/shop_app)
+
+</td>
+<td width="50%">
+
+### 🌐 Social Media
+
+A social media web application built with React and TypeScript.
+
+[View Repository](https://github.com/Nishant393/Social-Media)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🎓 Tech Institute Management
+
+An institute management web application.
+
+[Live Demo](https://tech-institute-management.vercel.app/)
+
+[View Repository](https://github.com/Nishant393/Tech-institute_management)
+
+</td>
+<td width="50%">
+
+### 💼 Personal Portfolio
+
+A personal portfolio website.
+
+[Live Portfolio](https://portfolio-client-five-nu.vercel.app/)
+
+[View Repository](https://github.com/Nishant393/portfolio)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-### ⚡ Coding Statistics
+### ⚡ GitHub Overview
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nishant393&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nishant393&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishant393&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishant393&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/><br/>
 
@@ -61,10 +127,24 @@
 
 ---
 
+## 📫 Contact Me
+
 <div align="center">
 
-### 💬 Thanks for Visiting My Profile!
+📧 **Email:** [nishantpawar393@gmail.com](mailto:nishantpawar393@gmail.com)
 
-⭐ Feel free to explore my repositories and connect with me.
+💼 **LinkedIn:** [Nishant Pawar](https://www.linkedin.com/in/nishant-pawar-44b4162bb)
+
+🌐 **Portfolio:** [Visit Website](https://portfolio-client-five-nu.vercel.app/)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
 
 </div>
